@@ -26,7 +26,72 @@
 <!--START_SECTION:waka-->
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-316%20hrs%2019%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.05%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.13%20million%20lines%20of%20code-blue?style=flat)
+
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                3206 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.04 % 
+🌆 Daytime                11413 commits       ███████████████░░░░░░░░░░   60.67 % 
+🌃 Evening                4014 commits        █████░░░░░░░░░░░░░░░░░░░░   21.34 % 
+🌙 Night                  178 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
+```
+📅 **I'm Most Productive on Thursday** 
+
+```text
+Monday                   3163 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.81 % 
+Tuesday                  3607 commits        █████░░░░░░░░░░░░░░░░░░░░   19.17 % 
+Wednesday                3446 commits        █████░░░░░░░░░░░░░░░░░░░░   18.32 % 
+Thursday                 3763 commits        █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
+Friday                   119 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
+Saturday                 1496 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
+Sunday                   3217 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.10 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+Dart                     16 hrs 30 mins      ████████████████░░░░░░░░░   65.93 % 
+Markdown                 4 hrs 50 mins       █████░░░░░░░░░░░░░░░░░░░░   19.33 % 
+Other                    2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
+Python                   40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
+Text                     24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
+
+🔥 Editors: 
+VS Code                  18 hrs 10 mins      ██████████████████░░░░░░░   72.58 % 
+Claude Code              6 hrs 41 mins       ███████░░░░░░░░░░░░░░░░░░   26.72 % 
+Codex Vscode             10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
+
+💻 Operating System: 
+Mac                      25 hrs 2 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 10 hrs 45 mins (43.0%)
+
+✍️ 8,150 lines written by AI, 103 lines written by hand (98.75% AI-written)
+
+🔤 2,314,009 Input Tokens, 748,708 Output Tokens
+
+💵 $55.36 Estimated AI Cost This Week
+
+🧠 12 AI Sessions, 97 AI Prompts
+
+Opus                     8,171 lines         ██████████████████████░░░   89.12 % 
+Fable                    961 lines           ███░░░░░░░░░░░░░░░░░░░░░░   10.48 % 
+GPT                      37 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
+Github-Copilot           0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 98.75% of written lines came from AI
+📚 Verbose Prompter — average 2,979 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 1.51% of changed lines were hand-edited
+```
 
 **I Mostly Code in Dart** 
 
@@ -41,5 +106,5 @@ TypeScript               1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 2026-11-30 @15:06:12 UTC
+ Last Updated on 2026-12-01 @06:37:14 UTC
 <!--END_SECTION:waka-->
