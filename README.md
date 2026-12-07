@@ -24,24 +24,24 @@
 ⚡ Here are my WakaTime statistics:
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-337%20hrs%2030%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-345%20hrs%2016%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.33%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.35%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                3214 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.02 % 
-🌆 Daytime                11466 commits       ███████████████░░░░░░░░░░   60.71 % 
-🌃 Evening                4028 commits        █████░░░░░░░░░░░░░░░░░░░░   21.33 % 
+🌞 Morning                3218 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
+🌆 Daytime                11470 commits       ███████████████░░░░░░░░░░   60.71 % 
+🌃 Evening                4028 commits        █████░░░░░░░░░░░░░░░░░░░░   21.32 % 
 🌙 Night                  178 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   3189 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.89 % 
-Tuesday                  3639 commits        █████░░░░░░░░░░░░░░░░░░░░   19.27 % 
-Wednesday                3450 commits        █████░░░░░░░░░░░░░░░░░░░░   18.27 % 
+Monday                   3197 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
+Tuesday                  3639 commits        █████░░░░░░░░░░░░░░░░░░░░   19.26 % 
+Wednesday                3450 commits        █████░░░░░░░░░░░░░░░░░░░░   18.26 % 
 Thursday                 3763 commits        █████░░░░░░░░░░░░░░░░░░░░   19.92 % 
 Friday                   119 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
 Saturday                 1496 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
@@ -53,59 +53,60 @@ Sunday                   3230 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Dart                     28 hrs 25 mins      ███████████████████░░░░░░   77.61 % 
-Markdown                 2 hrs 50 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
-TypeScript               1 hr 52 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.12 % 
-Other                    1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
-JSON                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+Dart                     24 hrs 27 mins      ████████████████░░░░░░░░░   65.94 % 
+TypeScript               3 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
+Markdown                 3 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
+Text                     2 hrs 1 min         █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+Other                    1 hr 28 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
 
 🔥 Editors: 
-Claude Code              19 hrs 2 mins       █████████████░░░░░░░░░░░░   52.01 % 
-VS Code                  17 hrs 27 mins      ████████████░░░░░░░░░░░░░   47.66 % 
-Codex Vscode             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+Claude Code              24 hrs 3 mins       ████████████████░░░░░░░░░   64.86 % 
+VS Code                  12 hrs 31 mins      ████████░░░░░░░░░░░░░░░░░   33.78 % 
+Android Studio           17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
+Codex Vscode             13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
 Postman                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Mac                      36 hrs 36 mins      █████████████████████████   100.00 % 
+Mac                      37 hrs 6 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 24 hrs 39 mins (67.34%)
+⏱ AI Coding Time: 28 hrs 57 mins (78.06%)
 
-✍️ 39,603 lines written by AI, 355 lines written by hand (99.11% AI-written)
+✍️ 53,534 lines written by AI, 341 lines written by hand (99.37% AI-written)
 
-🔤 9,005,946 Input Tokens, 2,798,518 Output Tokens
+🔤 11,122,361 Input Tokens, 3,404,744 Output Tokens
 
-💵 $246.19 Estimated AI Cost This Week
+💵 $306.12 Estimated AI Cost This Week
 
-🧠 25 AI Sessions, 198 AI Prompts
+🧠 29 AI Sessions, 210 AI Prompts
 
-Opus                     44,149 lines        ████████████████████████░   97.86 % 
-Fable                    653 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
-GPT                      312 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
+Opus                     58,531 lines        █████████████████████████   98.35 % 
+Fable                    653 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
+GPT                      329 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.11% of written lines came from AI
-📚 Verbose Prompter — average 1,572 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 2.67% of changed lines were hand-edited
+🤖 AI-Driven — 99.37% of written lines came from AI
+📄 Detailed Prompter — average 1,439 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 2.24% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
 
 ```text
-Dart                     90 repos            ████████████████░░░░░░░░░   65.22 % 
-HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
-JavaScript               2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
-Kotlin                   2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
+Dart                     91 repos            ████████████████░░░░░░░░░   65.47 % 
+HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
+JavaScript               2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
+Kotlin                   2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
 TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
 ```
 
 
 
 
- Last Updated on 2026-12-07 @01:54:40 UTC
+ Last Updated on 2026-12-07 @14:54:01 UTC
 <!--END_SECTION:waka-->
