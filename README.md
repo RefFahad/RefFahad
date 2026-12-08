@@ -24,7 +24,7 @@
 ⚡ Here are my WakaTime statistics:
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-345%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-352%20hrs%2017%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.35%20million%20lines%20of%20code-blue?style=flat)
 
@@ -53,46 +53,47 @@ Sunday                   3230 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Dart                     24 hrs 27 mins      ████████████████░░░░░░░░░   65.94 % 
-TypeScript               3 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
-Markdown                 3 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
-Text                     2 hrs 1 min         █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
-Other                    1 hr 28 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
+Dart                     21 hrs 57 mins      ███████████████░░░░░░░░░░   58.70 % 
+Text                     4 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.01 % 
+TypeScript               3 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.28 % 
+Markdown                 3 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
+Other                    1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
 
 🔥 Editors: 
-Claude Code              24 hrs 3 mins       ████████████████░░░░░░░░░   64.86 % 
-VS Code                  12 hrs 31 mins      ████████░░░░░░░░░░░░░░░░░   33.78 % 
-Android Studio           17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
-Codex Vscode             13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
-Postman                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Claude Code              21 hrs 46 mins      ███████████████░░░░░░░░░░   58.21 % 
+VS Code                  11 hrs 43 mins      ████████░░░░░░░░░░░░░░░░░   31.34 % 
+Codex Vscode             3 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
+Android Studio           25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+Codex Exec               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 
 💻 Operating System: 
-Mac                      37 hrs 6 mins       █████████████████████████   100.00 % 
+Mac                      37 hrs 23 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 57 mins (78.06%)
+⏱ AI Coding Time: 29 hrs 43 mins (79.47%)
 
-✍️ 53,534 lines written by AI, 341 lines written by hand (99.37% AI-written)
+✍️ 53,490 lines written by AI, 905 lines written by hand (98.34% AI-written)
 
-🔤 11,122,361 Input Tokens, 3,404,744 Output Tokens
+🔤 10,420,159 Input Tokens, 3,318,299 Output Tokens
 
-💵 $306.12 Estimated AI Cost This Week
+💵 $292.89 Estimated AI Cost This Week
 
-🧠 29 AI Sessions, 210 AI Prompts
+🧠 32 AI Sessions, 210 AI Prompts
 
-Opus                     58,531 lines        █████████████████████████   98.35 % 
-Fable                    653 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
-GPT                      329 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     59,433 lines        █████████████████████████   98.76 % 
+GPT                      745 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
+Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Androidstudio            0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.37% of written lines came from AI
-📄 Detailed Prompter — average 1,439 characters per prompt
+🤖 AI-Driven — 98.34% of written lines came from AI
+📄 Detailed Prompter — average 1,359 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 2.24% of changed lines were hand-edited
+🚀 High AI Trust — 2.78% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -108,5 +109,5 @@ TypeScript               1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-08 @04:58:15 UTC
+ Last Updated on 2026-12-08 @20:12:00 UTC
 <!--END_SECTION:waka-->
