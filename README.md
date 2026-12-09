@@ -24,28 +24,28 @@
 ⚡ Here are my WakaTime statistics:
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-352%20hrs%2017%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-353%20hrs%201%20min-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.35%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.51%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                3218 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
-🌆 Daytime                11470 commits       ███████████████░░░░░░░░░░   60.71 % 
-🌃 Evening                4028 commits        █████░░░░░░░░░░░░░░░░░░░░   21.32 % 
+🌞 Morning                3227 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
+🌆 Daytime                11507 commits       ███████████████░░░░░░░░░░   60.73 % 
+🌃 Evening                4037 commits        █████░░░░░░░░░░░░░░░░░░░░   21.30 % 
 🌙 Night                  178 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   3197 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
-Tuesday                  3639 commits        █████░░░░░░░░░░░░░░░░░░░░   19.26 % 
-Wednesday                3450 commits        █████░░░░░░░░░░░░░░░░░░░░   18.26 % 
-Thursday                 3763 commits        █████░░░░░░░░░░░░░░░░░░░░   19.92 % 
+Monday                   3218 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
+Tuesday                  3655 commits        █████░░░░░░░░░░░░░░░░░░░░   19.29 % 
+Wednesday                3461 commits        █████░░░░░░░░░░░░░░░░░░░░   18.26 % 
+Thursday                 3763 commits        █████░░░░░░░░░░░░░░░░░░░░   19.86 % 
 Friday                   119 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
-Saturday                 1496 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
-Sunday                   3230 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.10 % 
+Saturday                 1496 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
+Sunday                   3237 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.08 % 
 ```
 
 
@@ -53,61 +53,61 @@ Sunday                   3230 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Dart                     21 hrs 57 mins      ███████████████░░░░░░░░░░   58.70 % 
-Text                     4 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.01 % 
-TypeScript               3 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.28 % 
-Markdown                 3 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
-Other                    1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
+Dart                     13 hrs 35 mins      ███████████░░░░░░░░░░░░░░   43.14 % 
+Text                     7 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   22.31 % 
+TypeScript               3 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
+Markdown                 2 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+Other                    1 hr 48 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
 
 🔥 Editors: 
-Claude Code              21 hrs 46 mins      ███████████████░░░░░░░░░░   58.21 % 
-VS Code                  11 hrs 43 mins      ████████░░░░░░░░░░░░░░░░░   31.34 % 
-Codex Vscode             3 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
-Android Studio           25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
-Codex Exec               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+Claude Code              17 hrs 55 mins      ██████████████░░░░░░░░░░░   56.93 % 
+VS Code                  9 hrs 39 mins       ████████░░░░░░░░░░░░░░░░░   30.66 % 
+Codex Vscode             3 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.97 % 
+Android Studio           25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
+Codex Exec               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 
 💻 Operating System: 
-Mac                      37 hrs 23 mins      █████████████████████████   100.00 % 
+Mac                      31 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 29 hrs 43 mins (79.47%)
+⏱ AI Coding Time: 24 hrs 26 mins (77.6%)
 
-✍️ 53,490 lines written by AI, 905 lines written by hand (98.34% AI-written)
+✍️ 43,170 lines written by AI, 846 lines written by hand (98.08% AI-written)
 
-🔤 10,420,159 Input Tokens, 3,318,299 Output Tokens
+🔤 8,094,540 Input Tokens, 2,571,634 Output Tokens
 
-💵 $292.89 Estimated AI Cost This Week
+💵 $228.47 Estimated AI Cost This Week
 
-🧠 32 AI Sessions, 210 AI Prompts
+🧠 28 AI Sessions, 156 AI Prompts
 
-Opus                     59,433 lines        █████████████████████████   98.76 % 
-GPT                      745 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
+Opus                     48,023 lines        █████████████████████████   98.47 % 
+GPT                      745 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Androidstudio            0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.34% of written lines came from AI
-📄 Detailed Prompter — average 1,359 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 2.78% of changed lines were hand-edited
+🤖 AI-Driven — 98.08% of written lines came from AI
+📄 Detailed Prompter — average 1,102 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 3.09% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
 
 ```text
-Dart                     91 repos            ████████████████░░░░░░░░░   65.47 % 
-HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
-JavaScript               2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
-Kotlin                   2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
-TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
+Dart                     92 repos            ████████████████░░░░░░░░░   65.71 % 
+HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.43 % 
+JavaScript               2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+Kotlin                   2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
 ```
 
 
 
 
- Last Updated on 2026-12-08 @20:12:00 UTC
+ Last Updated on 2026-12-09 @10:08:44 UTC
 <!--END_SECTION:waka-->
