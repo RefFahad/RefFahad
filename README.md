@@ -24,77 +24,9 @@
 ⚡ Here are my WakaTime statistics:
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-357%20hrs%2058%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-362%20hrs%209%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.84%20million%20lines%20of%20code-blue?style=flat)
-
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                3240 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.97 % 
-🌆 Daytime                11614 commits       ███████████████░░░░░░░░░░   60.82 % 
-🌃 Evening                4065 commits        █████░░░░░░░░░░░░░░░░░░░░   21.29 % 
-🌙 Night                  178 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
-```
-📅 **I'm Most Productive on Thursday** 
-
-```text
-Monday                   3244 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
-Tuesday                  3687 commits        █████░░░░░░░░░░░░░░░░░░░░   19.31 % 
-Wednesday                3515 commits        █████░░░░░░░░░░░░░░░░░░░░   18.41 % 
-Thursday                 3787 commits        █████░░░░░░░░░░░░░░░░░░░░   19.83 % 
-Friday                   119 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
-Saturday                 1496 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 % 
-Sunday                   3249 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.01 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-Dart                     18 hrs 53 mins      █████████████░░░░░░░░░░░░   50.75 % 
-Text                     7 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   18.99 % 
-TypeScript               3 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
-Markdown                 2 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.21 % 
-Other                    2 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
-
-🔥 Editors: 
-Claude Code              17 hrs 46 mins      ████████████░░░░░░░░░░░░░   47.74 % 
-VS Code                  15 hrs 31 mins      ██████████░░░░░░░░░░░░░░░   41.71 % 
-Codex Vscode             3 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.28 % 
-Android Studio           26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
-Codex Exec               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
-
-💻 Operating System: 
-Mac                      37 hrs 14 mins      █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 27 hrs 15 mins (73.18%)
-
-✍️ 43,269 lines written by AI, 900 lines written by hand (97.96% AI-written)
-
-🔤 8,226,987 Input Tokens, 2,615,683 Output Tokens
-
-💵 $237.76 Estimated AI Cost This Week
-
-🧠 28 AI Sessions, 214 AI Prompts
-
-Opus                     48,652 lines        █████████████████████████   98.49 % 
-GPT                      745 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
-Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Androidstudio            0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 97.96% of written lines came from AI
-📄 Detailed Prompter — average 1,452 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 3.03% of changed lines were hand-edited
-```
 
 **I Mostly Code in Dart** 
 
@@ -109,5 +41,5 @@ TypeScript               1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-10 @19:25:45 UTC
+ Last Updated on 2026-12-11 @10:09:08 UTC
 <!--END_SECTION:waka-->
