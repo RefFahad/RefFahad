@@ -24,7 +24,7 @@
 ⚡ Here are my WakaTime statistics:
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-372%20hrs%2047%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-377%20hrs%2043%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.99%20million%20lines%20of%20code-blue?style=flat)
 
@@ -53,47 +53,47 @@ Sunday                   3271 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Dart                     29 hrs 8 mins       ████████████████████░░░░░   80.16 % 
-Text                     3 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 % 
-Markdown                 1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
-Kotlin                   1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
-Other                    50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
+Dart                     34 hrs 23 mins      █████████████████████░░░░   83.58 % 
+Markdown                 1 hr 25 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
+TypeScript               1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
+Kotlin                   1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
+Other                    55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
 
 🔥 Editors: 
-VS Code                  28 hrs 10 mins      ███████████████████░░░░░░   77.48 % 
-Claude Code              7 hrs 53 mins       █████░░░░░░░░░░░░░░░░░░░░   21.70 % 
-Codex Vscode             15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
-Postman                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
-Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+VS Code                  29 hrs 57 mins      ██████████████████░░░░░░░   72.80 % 
+Claude Code              10 hrs 53 mins      ███████░░░░░░░░░░░░░░░░░░   26.48 % 
+Codex Vscode             15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 % 
+Postman                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 💻 Operating System: 
-Mac                      36 hrs 21 mins      █████████████████████████   100.00 % 
+Mac                      41 hrs 9 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 hrs 30 mins (56.39%)
+⏱ AI Coding Time: 24 hrs 42 mins (60.04%)
 
-✍️ 18,084 lines written by AI, 1,122 lines written by hand (94.16% AI-written)
+✍️ 25,769 lines written by AI, 1,169 lines written by hand (95.66% AI-written)
 
-🔤 7,306,574 Input Tokens, 1,623,920 Output Tokens
+🔤 8,429,492 Input Tokens, 2,052,279 Output Tokens
 
-💵 $131.46 Estimated AI Cost This Week
+💵 $157.36 Estimated AI Cost This Week
 
-🧠 24 AI Sessions, 256 AI Prompts
+🧠 29 AI Sessions, 294 AI Prompts
 
-Opus                     21,359 lines        ████████████████████████░   97.61 % 
-GPT                      522 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.39 % 
+Opus                     29,999 lines        █████████████████████████   98.29 % 
+GPT                      522 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Claude-Code              0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.16% of written lines came from AI
-📄 Detailed Prompter — average 1,389 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🚀 High AI Trust — 8.8% of changed lines were hand-edited
+🤖 AI-Driven — 95.66% of written lines came from AI
+📄 Detailed Prompter — average 1,247 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🚀 High AI Trust — 6.68% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -109,5 +109,5 @@ Kotlin                   2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-15 @18:47:16 UTC
+ Last Updated on 2026-12-16 @09:16:59 UTC
 <!--END_SECTION:waka-->
