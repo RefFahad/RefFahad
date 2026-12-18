@@ -24,7 +24,7 @@
 ⚡ Here are my WakaTime statistics:
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-377%20hrs%2043%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-379%20hrs%204%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-13.00%20million%20lines%20of%20code-blue?style=flat)
 
@@ -53,45 +53,46 @@ Sunday                   3271 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Dart                     26 hrs 45 mins      █████████████████████░░░░   82.65 % 
-TypeScript               1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
-Markdown                 1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 % 
-Kotlin                   1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
-YAML                     29 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
+Dart                     23 hrs 30 mins      ███████████████████░░░░░░   77.27 % 
+TypeScript               1 hr 56 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
+CSS                      1 hr 38 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
+Markdown                 1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 % 
+YAML                     32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
 
 🔥 Editors: 
-VS Code                  22 hrs 58 mins      ██████████████████░░░░░░░   70.94 % 
-Claude Code              9 hrs 7 mins        ███████░░░░░░░░░░░░░░░░░░   28.19 % 
-Codex Vscode             15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
-Postman                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+VS Code                  22 hrs 48 mins      ███████████████████░░░░░░   74.91 % 
+Claude Code              7 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   24.74 % 
+Codex Vscode             3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+Android Studio           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Postman                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 💻 Operating System: 
-Mac                      32 hrs 22 mins      █████████████████████████   100.00 % 
+Mac                      30 hrs 26 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 45 mins (61.03%)
+⏱ AI Coding Time: 16 hrs 55 mins (55.59%)
 
-✍️ 22,778 lines written by AI, 1,016 lines written by hand (95.73% AI-written)
+✍️ 19,307 lines written by AI, 800 lines written by hand (96.02% AI-written)
 
-🔤 7,029,581 Input Tokens, 1,680,747 Output Tokens
+🔤 5,329,141 Input Tokens, 1,399,796 Output Tokens
 
-💵 $135.23 Estimated AI Cost This Week
+💵 $123.18 Estimated AI Cost This Week
 
-🧠 25 AI Sessions, 222 AI Prompts
+🧠 24 AI Sessions, 189 AI Prompts
 
-Opus                     26,160 lines        █████████████████████████   98.04 % 
-GPT                      522 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
+Opus                     23,000 lines        █████████████████████████   99.43 % 
+GPT                      133 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 95.73% of written lines came from AI
-📄 Detailed Prompter — average 1,017 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 6.62% of changed lines were hand-edited
+🤖 AI-Driven — 96.02% of written lines came from AI
+📄 Detailed Prompter — average 962 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 6.19% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -107,5 +108,5 @@ Kotlin                   2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-17 @20:27:28 UTC
+ Last Updated on 2026-12-18 @04:21:06 UTC
 <!--END_SECTION:waka-->
