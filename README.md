@@ -24,7 +24,7 @@
 ⚡ Here are my WakaTime statistics:
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-379%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-382%20hrs%205%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-13.02%20million%20lines%20of%20code-blue?style=flat)
 
@@ -53,46 +53,45 @@ Sunday                   3280 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Dart                     23 hrs 30 mins      ███████████████████░░░░░░   77.27 % 
-TypeScript               1 hr 56 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
-CSS                      1 hr 38 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
-Markdown                 1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 % 
-YAML                     32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+Dart                     17 hrs 27 mins      █████████████████░░░░░░░░   67.11 % 
+TypeScript               3 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.30 % 
+CSS                      1 hr 39 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
+Markdown                 51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
+YAML                     47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.05 % 
 
 🔥 Editors: 
-VS Code                  22 hrs 48 mins      ███████████████████░░░░░░   74.91 % 
-Claude Code              7 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   24.74 % 
-Codex Vscode             3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
-Android Studio           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
-Postman                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+VS Code                  17 hrs 17 mins      █████████████████░░░░░░░░   66.46 % 
+Claude Code              8 hrs 35 mins       ████████░░░░░░░░░░░░░░░░░   33.00 % 
+Codex Vscode             3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+Notes                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+Android Studio           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 
 💻 Operating System: 
-Mac                      30 hrs 26 mins      █████████████████████████   100.00 % 
+Mac                      26 hrs              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 55 mins (55.59%)
+⏱ AI Coding Time: 13 hrs 56 mins (53.61%)
 
-✍️ 19,307 lines written by AI, 800 lines written by hand (96.02% AI-written)
+✍️ 18,504 lines written by AI, 717 lines written by hand (96.27% AI-written)
 
-🔤 5,329,141 Input Tokens, 1,399,796 Output Tokens
+🔤 3,602,145 Input Tokens, 1,034,898 Output Tokens
 
-💵 $123.18 Estimated AI Cost This Week
+💵 $88.47 Estimated AI Cost This Week
 
-🧠 24 AI Sessions, 189 AI Prompts
+🧠 26 AI Sessions, 146 AI Prompts
 
-Opus                     23,000 lines        █████████████████████████   99.43 % 
-GPT                      133 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
-Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     20,939 lines        █████████████████████████   99.42 % 
+GPT                      122 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.02% of written lines came from AI
-📄 Detailed Prompter — average 962 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 6.19% of changed lines were hand-edited
+🤖 AI-Driven — 96.27% of written lines came from AI
+📄 Detailed Prompter — average 768 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 4.88% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -108,5 +107,5 @@ Kotlin                   2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-20 @23:15:34 UTC
+ Last Updated on 2026-12-21 @04:26:00 UTC
 <!--END_SECTION:waka-->
