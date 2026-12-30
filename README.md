@@ -28,6 +28,69 @@
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-13.56%20million%20lines%20of%20code-blue?style=flat)
 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                3279 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.02 % 
+🌆 Daytime                11717 commits       ███████████████░░░░░░░░░░   60.82 % 
+🌃 Evening                4087 commits        █████░░░░░░░░░░░░░░░░░░░░   21.21 % 
+🌙 Night                  182 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
+```
+📅 **I'm Most Productive on Thursday** 
+
+```text
+Monday                   3300 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.13 % 
+Tuesday                  3714 commits        █████░░░░░░░░░░░░░░░░░░░░   19.28 % 
+Wednesday                3519 commits        █████░░░░░░░░░░░░░░░░░░░░   18.27 % 
+Thursday                 3805 commits        █████░░░░░░░░░░░░░░░░░░░░   19.75 % 
+Friday                   121 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
+Saturday                 1503 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.80 % 
+Sunday                   3303 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.15 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+Dart                     36 hrs 23 mins      ███████████████████████░░   90.16 % 
+Other                    57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
+YAML                     51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
+Kotlin                   24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+Markdown                 24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.00 % 
+
+🔥 Editors: 
+VS Code                  32 hrs 27 mins      ████████████████████░░░░░   80.40 % 
+Claude Code              7 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
+Xcode                    11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+Postman                  10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
+
+💻 Operating System: 
+Mac                      40 hrs 22 mins      █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 16 hrs 53 mins (41.83%)
+
+✍️ 18,522 lines written by AI, 1,327 lines written by hand (93.31% AI-written)
+
+🔤 7,568,214 Input Tokens, 1,809,096 Output Tokens
+
+💵 $132.64 Estimated AI Cost This Week
+
+🧠 24 AI Sessions, 234 AI Prompts
+
+Opus                     21,161 lines        █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 93.31% of written lines came from AI
+📚 Verbose Prompter — average 1,757 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🚀 High AI Trust — 8.25% of changed lines were hand-edited
+```
+
 **I Mostly Code in Dart** 
 
 ```text
@@ -41,5 +104,5 @@ Kotlin                   2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-30 @05:22:49 UTC
+ Last Updated on 2026-12-30 @15:57:13 UTC
 <!--END_SECTION:waka-->
