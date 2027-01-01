@@ -53,44 +53,44 @@ Sunday                   3303 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Dart                     37 hrs 46 mins      ███████████████████████░░   93.89 % 
-YAML                     46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
-Other                    39 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
-Bash                     18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
-Kotlin                   14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
+Dart                     33 hrs 59 mins      ███████████████████████░░   93.58 % 
+YAML                     44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+Other                    38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+Bash                     18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
+HTTP Request             10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
 
 🔥 Editors: 
-VS Code                  32 hrs 2 mins       ████████████████████░░░░░   79.64 % 
-Claude Code              7 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   19.39 % 
-Postman                  10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
-Xcode                    9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
-Codex Vscode             3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+VS Code                  29 hrs 5 mins       ████████████████████░░░░░   80.10 % 
+Claude Code              6 hrs 50 mins       █████░░░░░░░░░░░░░░░░░░░░   18.83 % 
+Postman                  10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+Xcode                    9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+Codex Vscode             3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
 
 💻 Operating System: 
-Mac                      40 hrs 14 mins      █████████████████████████   100.00 % 
+Mac                      36 hrs 19 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 4 mins (42.41%)
+⏱ AI Coding Time: 14 hrs 30 mins (39.93%)
 
-✍️ 12,716 lines written by AI, 1,445 lines written by hand (89.8% AI-written)
+✍️ 11,069 lines written by AI, 1,215 lines written by hand (90.11% AI-written)
 
-🔤 6,672,122 Input Tokens, 1,323,249 Output Tokens
+🔤 5,950,610 Input Tokens, 1,081,220 Output Tokens
 
-💵 $96.65 Estimated AI Cost This Week
+💵 $73.49 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 204 AI Prompts
+🧠 20 AI Sessions, 169 AI Prompts
 
-Opus                     14,661 lines        █████████████████████████   98.30 % 
-GPT                      254 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
+Opus                     12,426 lines        ████████████████████████░   98.00 % 
+GPT                      254 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 89.8% of written lines came from AI
-📚 Verbose Prompter — average 1,619 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 11.42% of changed lines were hand-edited
+🤖 AI-Driven — 90.11% of written lines came from AI
+📚 Verbose Prompter — average 1,774 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 11.67% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -106,5 +106,5 @@ Kotlin                   2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 2027-01-01 @01:20:47 UTC
+ Last Updated on 2027-01-01 @12:22:33 UTC
 <!--END_SECTION:waka-->
